@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "streetfood_core:pineapple"
+    }
+  ],
+  "result": {
+    "id": "streetfood_core:pineapple_seedling",
+    "count": 1
+  }
+}

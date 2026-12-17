@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "natural=false": {
+      "model": "streetfood_core:block/wild_cilantro"
+    },
+    "natural=true": {
+      "model": "streetfood_core:block/wild_cilantro"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.streetfood.core.fabric.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "SaltSmeltingMixin",
+    "KitchenKnifeAnvilMixin",
+    "RoasterDestructionMixin",
+    "RoasterPlayerDestructionMixin"
+  ],
+  "client": ["MixingBowlSlotSpriteMixin", "CitrusLeavesRenderLayerMixin"],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

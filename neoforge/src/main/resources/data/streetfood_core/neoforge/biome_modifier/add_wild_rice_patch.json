@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#streetfood_core:has_wild_rice",
+  "features": "streetfood_core:wild_rice_patch",
+  "step": "vegetal_decoration"
+}

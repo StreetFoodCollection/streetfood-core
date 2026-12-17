@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "streetfood_core:item/loaded_skewer"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "streetfood_core:frying",
+  "ingredient": {
+    "item": "streetfood_core:corn_dough"
+  },
+  "result": {
+    "id": "streetfood_core:corn_tortilla",
+    "count": 2
+  },
+  "cooking_ticks": 160
+}

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "natural=false": {
+      "model": "streetfood_core:block/wild_hibiscus"
+    },
+    "natural=true": {
+      "model": "streetfood_core:block/wild_hibiscus"
+    }
+  }
+}

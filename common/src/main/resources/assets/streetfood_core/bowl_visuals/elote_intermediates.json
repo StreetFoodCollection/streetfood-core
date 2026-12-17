@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "items": {
+    "streetfood_core:mayonnaise": "streetfood_core:block/bowl_contents/cream_yellow",
+    "streetfood_core:sour_cream": "streetfood_core:block/bowl_contents/cream_white",
+    "streetfood_core:salt": "streetfood_core:block/bowl_contents/wheat_flour",
+    "streetfood_core:melting_cheese": "streetfood_core:block/bowl_contents/cheese_curd",
+    "streetfood_core:fresh_cheese": "streetfood_core:block/bowl_contents/cheese_curd"
+  }
+}

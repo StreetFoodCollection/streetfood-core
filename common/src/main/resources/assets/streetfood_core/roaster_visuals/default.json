@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "visual": "streetfood_core:default",
+  "raw": "streetfood_core:block/roaster/raw_100",
+  "partial": "streetfood_core:block/roaster/partial_100",
+  "ready": {
+    "25": "streetfood_core:block/roaster/ready_33",
+    "50": "streetfood_core:block/roaster/ready_33",
+    "75": "streetfood_core:block/roaster/ready_66",
+    "100": "streetfood_core:block/roaster/ready_100"
+  }
+}

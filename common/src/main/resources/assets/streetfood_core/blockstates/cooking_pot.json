@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "streetfood_core:block/cooking_pot"
+    }
+  }
+}

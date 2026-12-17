@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "age=0": {
+      "model": "streetfood_core:block/rice_stage0"
+    },
+    "age=1": {
+      "model": "streetfood_core:block/rice_stage1"
+    },
+    "age=2": {
+      "model": "streetfood_core:block/rice_stage2_bottom"
+    },
+    "age=3": {
+      "model": "streetfood_core:block/rice_stage3_bottom"
+    }
+  }
+}

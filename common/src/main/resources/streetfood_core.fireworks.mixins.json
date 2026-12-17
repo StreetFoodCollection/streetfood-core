@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.streetfood.core.fireworks.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["FireworkRocketRecipeMixin", "FireworkStarTooltipMixin", "FireworkRocketTooltipMixin"],
+  "client": ["client.FireworkRocketEntityMixin", "client.FireworkStarterMixin", "client.RegionalFireworkModelMixin"],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

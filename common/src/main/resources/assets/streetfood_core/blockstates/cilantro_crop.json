@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "age=0": {
+      "model": "streetfood_core:block/cilantro_stage0"
+    },
+    "age=1": {
+      "model": "streetfood_core:block/cilantro_stage1"
+    },
+    "age=2": {
+      "model": "streetfood_core:block/cilantro_stage2"
+    },
+    "age=3": {
+      "model": "streetfood_core:block/cilantro_stage3"
+    },
+    "age=4": {
+      "model": "streetfood_core:block/cilantro_stage4"
+    }
+  }
+}

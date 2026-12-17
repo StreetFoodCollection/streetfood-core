@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "streetfood_core:block/rice_stage2_bottom"
+  }
+}

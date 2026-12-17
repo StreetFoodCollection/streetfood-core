@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "streetfood_core:block/grill"
+    },
+    "lit=true": {
+      "model": "streetfood_core:block/grill_lit"
+    }
+  }
+}

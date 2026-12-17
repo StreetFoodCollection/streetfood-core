@@ -1,0 +1,11 @@
+{
+  "type": "streetfood_core:grinding",
+  "ingredient": {
+    "item": "minecraft:wheat"
+  },
+  "result": {
+    "id": "streetfood_core:wheat_flour",
+    "count": 2
+  },
+  "turns": 3
+}

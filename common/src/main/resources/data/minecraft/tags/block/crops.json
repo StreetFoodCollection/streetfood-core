@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "streetfood_core:chili_crop",
+    "streetfood_core:onion_crop",
+    "streetfood_core:corn_crop",
+    "streetfood_core:pineapple_crop",
+    "streetfood_core:garlic_crop",
+    "streetfood_core:cilantro_crop"
+  ]
+}

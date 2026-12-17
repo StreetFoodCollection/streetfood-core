@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "streetfood_core:block/pan",
+      "y": 0
+    },
+    "facing=south": {
+      "model": "streetfood_core:block/pan",
+      "y": 90
+    },
+    "facing=west": {
+      "model": "streetfood_core:block/pan",
+      "y": 180
+    },
+    "facing=north": {
+      "model": "streetfood_core:block/pan",
+      "y": 270
+    }
+  }
+}

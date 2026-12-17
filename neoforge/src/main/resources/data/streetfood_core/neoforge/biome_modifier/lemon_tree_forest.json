@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#streetfood_core:has_lemon_tree/forest",
+  "features": "streetfood_core:lemon_tree_forest",
+  "step": "vegetal_decoration"
+}

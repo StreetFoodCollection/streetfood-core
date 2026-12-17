@@ -1,0 +1,19 @@
+sourceSets.main.java.srcDir(rootProject.file('common/src/tooltip/java'))
+
+repositories {
+    exclusiveContent {
+        forRepository {
+            maven { url = 'https://api.modrinth.com/maven' }
+        }
+        filter { includeGroup('maven.modrinth') }
+    }
+}
+
+def fabric = project.name == 'fabric'
+def optionalApi = fabric ? 'modCompileOnly' : 'compileOnly'
+dependencies {
+    add(optionalApi, "maven.modrinth:jade:${fabric ? 'adpNvTZS' : 'eYz2YBGT'}")
+    add(optionalApi, "maven.modrinth:wthit:${fabric ? '3C8M1gtc' : 'xmRpwbgr'}")
+    add(optionalApi, "maven.modrinth:the-one-probe:${fabric ? 'ru2O1uxq' : 'kxB9y8zd'}")
+}
+

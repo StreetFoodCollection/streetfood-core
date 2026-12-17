@@ -1,0 +1,15 @@
+[versions]
+moddev = "2.0.148"
+loom = "1.14.10"
+neoforge = "21.1.266"
+neoform = "1.21.1-20240808.144430"
+fabric-loader = "0.19.2"
+fabric-api = "0.116.11+1.21.1"
+
+[libraries]
+fabric-loader = { module = "net.fabricmc:fabric-loader", version.ref = "fabric-loader" }
+fabric-api = { module = "net.fabricmc.fabric-api:fabric-api", version.ref = "fabric-api" }
+
+[plugins]
+moddev = { id = "net.neoforged.moddev", version.ref = "moddev" }
+loom = { id = "fabric-loom", version.ref = "loom" }

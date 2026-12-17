@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "streetfood_core:block/grinder"
+    },
+    "facing=east": {
+      "model": "streetfood_core:block/grinder",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "streetfood_core:block/grinder",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "streetfood_core:block/grinder",
+      "y": 270
+    }
+  }
+}

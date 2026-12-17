@@ -1,0 +1,6 @@
+{
+  "parent": "streetfood_core:block/bowl_contents/base/paste",
+  "textures": {
+    "food": "streetfood_core:block/bowl_contents/cream_yellow"
+  }
+}

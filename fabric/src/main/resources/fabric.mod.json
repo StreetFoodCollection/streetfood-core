@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "${mod_id}",
+  "version": "${mod_version}",
+  "name": "${mod_name}",
+  "icon": "assets/streetfood_core/textures/item/chili.png",
+  "authors": ["PumpkinSmashStudio"],
+  "description": "Grow new ingredients, craft kitchen equipment and prepare food with the shared cooking foundation of the StreetFood Collection.",
+  "license": "${mod_license}",
+  "environment": "*",
+  "entrypoints": {
+    "jei_mod_plugin": ["com.streetfood.core.compat.jei.StreetFoodJeiPlugin"],
+    "main": [
+      "com.streetfood.core.fabric.StreetFoodCoreFabric"
+    ],
+    "jade": ["com.streetfood.core.tooltip.JadeMixingBowlPlugin"],
+    "theoneprobe": ["com.streetfood.core.fabric.tooltip.ProbeMixingBowlPlugin"],
+    "client": [
+      "com.streetfood.core.fabric.client.StreetFoodCoreFabricClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=${fabric_loader_version}",
+    "fabric-api": ">=${fabric_api_version}",
+    "minecraft": "${minecraft_version}",
+    "java": ">=21"
+  },
+  "mixins": [
+    "streetfood_core.fabric.mixins.json",
+    "streetfood_core.furnace.mixins.json",
+    "streetfood_core.fireworks.mixins.json"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "items": {
+    "streetfood_core:garlic": "streetfood_core:block/bowl_contents/garlic",
+    "streetfood_core:corn": "streetfood_core:block/bowl_contents/corn",
+    "streetfood_core:cilantro": "streetfood_core:block/bowl_contents/cilantro",
+    "streetfood_core:pineapple": "streetfood_core:block/bowl_contents/pineapple",
+    "streetfood_core:corn_flour": "streetfood_core:block/bowl_contents/corn_flour",
+    "streetfood_core:wheat_flour": "streetfood_core:block/bowl_contents/wheat_flour",
+    "streetfood_core:corn_dough": "streetfood_core:block/bowl_contents/corn_dough",
+    "streetfood_core:wheat_dough": "streetfood_core:block/bowl_contents/wheat_dough",
+    "streetfood_core:chili": "streetfood_core:block/bowl_chili",
+    "streetfood_core:onion": "streetfood_core:block/bowl_onion",
+    "streetfood_core:vegetable_salad": "streetfood_core:block/salad_contents",
+    "minecraft:porkchop": "streetfood_core:block/bowl_contents/porkchop"
+  },
+  "water": "streetfood_core:block/bowl_contents/water",
+  "fallback": "streetfood_core:block/bowl_contents/fallback"
+}

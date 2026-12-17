@@ -1,0 +1,17 @@
+sourceSets.main.java.srcDir(rootProject.file('common/src/jei/java'))
+
+repositories {
+    exclusiveContent {
+        forRepository {
+            maven { url = 'https://maven.blamejared.com' }
+        }
+        filter { includeGroup('mezz.jei') }
+    }
+}
+
+def fabric = project.name == 'fabric'
+def jeiVersion = '19.51.0.418'
+def apiConfiguration = fabric ? 'modCompileOnly' : 'compileOnly'
+def commonApi = fabric ? 'common-api-intermediary' : 'common-api'
+
+dependencies.add(apiConfiguration, "mezz.jei:jei-1.21.1-${commonApi}:${jeiVersion}")

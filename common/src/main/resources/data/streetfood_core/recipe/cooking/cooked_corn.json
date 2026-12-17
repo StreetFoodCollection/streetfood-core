@@ -1,0 +1,24 @@
+{
+  "type": "streetfood_core:cooking",
+  "action": "cook",
+  "water_mode": "ingredient",
+  "cooking_ticks": 400,
+  "ingredients": [
+    {
+      "ingredient": {
+        "item": "streetfood_core:corn"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "streetfood_core:salt"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "id": "streetfood_core:cooked_corn",
+    "count": 1
+  }
+}

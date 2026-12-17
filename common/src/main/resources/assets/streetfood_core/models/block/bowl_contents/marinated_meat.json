@@ -1,0 +1,6 @@
+{
+  "parent": "streetfood_core:block/bowl_contents/base/meat_chunks",
+  "textures": {
+    "food": "streetfood_core:block/bowl_contents/marinated_meat"
+  }
+}

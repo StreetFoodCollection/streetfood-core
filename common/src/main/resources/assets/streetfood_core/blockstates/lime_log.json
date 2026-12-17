@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "streetfood_core:block/lime_log",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "streetfood_core:block/lime_log"
+    },
+    "axis=z": {
+      "model": "streetfood_core:block/lime_log",
+      "x": 90
+    }
+  }
+}

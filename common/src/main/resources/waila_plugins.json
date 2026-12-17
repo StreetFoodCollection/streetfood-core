@@ -1,0 +1,10 @@
+{
+  "streetfood_core:mixing_bowl": {
+    "entrypoints": {
+      "common": "com.streetfood.core.tooltip.WthitMixingBowlPlugin",
+      "client": "com.streetfood.core.tooltip.WthitMixingBowlPlugin"
+    },
+    "side": "*",
+    "required": ["streetfood_core"]
+  }
+}

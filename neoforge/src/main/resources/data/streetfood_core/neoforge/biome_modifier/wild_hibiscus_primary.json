@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#streetfood_core:has_wild_hibiscus/primary",
+  "features": "streetfood_core:wild_hibiscus_primary",
+  "step": "vegetal_decoration"
+}

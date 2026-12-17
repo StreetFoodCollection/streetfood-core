@@ -1,0 +1,19 @@
+{
+  "type": "streetfood_core:mixing",
+  "ingredients": [
+    {
+      "ingredient": {
+        "item": "streetfood_core:corn_flour"
+      }
+    },
+    {
+      "fluid": "minecraft:water",
+      "count": 1
+    }
+  ],
+  "result": {
+    "id": "streetfood_core:corn_dough",
+    "count": 1
+  },
+  "intermediate": true
+}

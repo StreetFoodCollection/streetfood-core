@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#streetfood_core:has_lime_tree/jungle",
+  "features": "streetfood_core:lime_tree_jungle",
+  "step": "vegetal_decoration"
+}

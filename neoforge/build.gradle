@@ -1,0 +1,53 @@
+plugins {
+    alias(libs.plugins.moddev)
+}
+
+neoForge {
+    version = libs.versions.neoforge.get()
+    parchment {
+        minecraftVersion = rootProject.parchment_minecraft_version
+        mappingsVersion = rootProject.parchment_mappings_version
+    }
+    runs {
+        client { client() }
+        server {
+            server()
+            programArgument '--nogui'
+        }
+        data {
+            data()
+            programArguments.addAll '--mod', rootProject.mod_id, '--all',
+                    '--output', file('src/generated/resources').absolutePath,
+                    '--existing', rootProject.file('common/src/main/resources').absolutePath
+        }
+        configureEach {
+            gameDirectory = file("run/${name}")
+        }
+    }
+    mods {
+        "${rootProject.mod_id}" { sourceSet(sourceSets.main) }
+    }
+}
+
+sourceSets.main.resources.srcDir('src/generated/resources')
+
+def generateModMetadata = tasks.register('generateModMetadata', ProcessResources) {
+    def properties = [
+        mod_id: rootProject.mod_id,
+        mod_name: rootProject.mod_name,
+        mod_version: rootProject.mod_version,
+        mod_license: rootProject.mod_license,
+        minecraft_version_range: rootProject.minecraft_version_range,
+        neo_version: libs.versions.neoforge.get()
+    ]
+    inputs.properties(properties)
+    expand(properties)
+    from('src/main/templates')
+    into(layout.buildDirectory.dir('generated/modMetadata'))
+}
+sourceSets.main.resources.srcDir(generateModMetadata)
+neoForge.ideSyncTask(generateModMetadata)
+
+apply from: rootProject.file('gradle/optional-tooltips.gradle')
+
+apply from: rootProject.file('gradle/optional-jei.gradle')

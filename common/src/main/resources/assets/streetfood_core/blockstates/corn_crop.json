@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "age=0,half=lower": {
+      "model": "streetfood_core:block/corn_stage0"
+    },
+    "age=0,half=upper": {
+      "model": "streetfood_core:block/corn_stage0"
+    },
+    "age=1,half=lower": {
+      "model": "streetfood_core:block/corn_stage1"
+    },
+    "age=1,half=upper": {
+      "model": "streetfood_core:block/corn_stage1"
+    },
+    "age=2,half=lower": {
+      "model": "streetfood_core:block/corn_stage2"
+    },
+    "age=2,half=upper": {
+      "model": "streetfood_core:block/corn_stage2"
+    },
+    "age=3,half=lower": {
+      "model": "streetfood_core:block/corn_stage3"
+    },
+    "age=3,half=upper": {
+      "model": "streetfood_core:block/corn_stage3"
+    },
+    "age=4,half=lower": {
+      "model": "streetfood_core:block/corn_stage4_lower"
+    },
+    "age=4,half=upper": {
+      "model": "streetfood_core:block/corn_stage4_upper"
+    },
+    "age=5,half=lower": {
+      "model": "streetfood_core:block/corn_stage5_lower"
+    },
+    "age=5,half=upper": {
+      "model": "streetfood_core:block/corn_stage5_upper"
+    },
+    "age=6,half=lower": {
+      "model": "streetfood_core:block/corn_stage6_lower"
+    },
+    "age=6,half=upper": {
+      "model": "streetfood_core:block/corn_stage6_upper"
+    },
+    "age=7,half=lower": {
+      "model": "streetfood_core:block/corn_stage7_lower"
+    },
+    "age=7,half=upper": {
+      "model": "streetfood_core:block/corn_stage7_upper"
+    }
+  }
+}

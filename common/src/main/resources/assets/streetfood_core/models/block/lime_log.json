@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "side": "streetfood_core:block/lime_log",
+    "end": "minecraft:block/oak_log_top"
+  }
+}

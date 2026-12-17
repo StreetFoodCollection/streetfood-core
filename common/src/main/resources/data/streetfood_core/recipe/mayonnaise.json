@@ -1,0 +1,35 @@
+{
+  "type": "streetfood_core:mixing",
+  "ingredients": [
+    {
+      "ingredient": {
+        "item": "minecraft:egg"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": [
+        {
+          "item": "streetfood_core:sunflower_oil_bottle"
+        },
+        {
+          "item": "streetfood_core:sunflower_oil_bucket"
+        }
+      ],
+      "count": 1
+    }
+  ],
+  "result": {
+    "id": "streetfood_core:mayonnaise",
+    "count": 1
+  },
+  "processing_ticks": 0,
+  "bowl": {
+    "action": "whisk",
+    "packaged_remainders": {
+      "streetfood_core:sunflower_oil_bottle": "minecraft:glass_bottle",
+      "streetfood_core:sunflower_oil_bucket": "minecraft:bucket"
+    },
+    "output_vessel": "minecraft:bowl"
+  }
+}

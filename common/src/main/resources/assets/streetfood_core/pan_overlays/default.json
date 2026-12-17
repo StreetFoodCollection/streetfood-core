@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "recipes": {
+    "streetfood_core:frying/corn_tortilla": {
+      "raw": "streetfood_core:block/pan/corn_tortilla_raw",
+      "partial": "streetfood_core:block/pan/corn_tortilla_partial",
+      "ready": "streetfood_core:block/pan/corn_tortilla_ready"
+    },
+    "streetfood_core:frying/wheat_tortilla": {
+      "raw": "streetfood_core:block/pan/wheat_tortilla_raw",
+      "partial": "streetfood_core:block/pan/wheat_tortilla_partial",
+      "ready": "streetfood_core:block/pan/wheat_tortilla_ready"
+    }
+  },
+  "fallback": "streetfood_core:block/pan/fallback"
+}

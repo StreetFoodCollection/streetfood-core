@@ -1,0 +1,32 @@
+{
+  "textures": {
+    "food": "streetfood_core:block/pan/wheat_tortilla_ready",
+    "particle": "#food"
+  },
+  "elements": [
+    {
+      "from": [
+        2.5,
+        1.03,
+        3
+      ],
+      "to": [
+        9.5,
+        1.18,
+        10
+      ],
+      "shade": false,
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#food"
+        }
+      }
+    }
+  ]
+}

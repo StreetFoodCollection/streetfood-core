@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "natural=false,half=lower": {
+      "model": "streetfood_core:block/wild_corn_bottom"
+    },
+    "natural=false,half=upper": {
+      "model": "streetfood_core:block/wild_corn_top"
+    },
+    "natural=true,half=lower": {
+      "model": "streetfood_core:block/wild_corn_bottom"
+    },
+    "natural=true,half=upper": {
+      "model": "streetfood_core:block/wild_corn_top"
+    }
+  }
+}

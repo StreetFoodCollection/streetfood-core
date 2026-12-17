@@ -1,0 +1,11 @@
+{
+  "type": "streetfood_core:grinding",
+  "ingredient": {
+    "item": "streetfood_core:corn"
+  },
+  "result": {
+    "id": "streetfood_core:corn_flour",
+    "count": 2
+  },
+  "turns": 3
+}

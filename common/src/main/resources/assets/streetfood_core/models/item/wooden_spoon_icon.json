@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "streetfood_core:item/wooden_spoon"
+  }
+}

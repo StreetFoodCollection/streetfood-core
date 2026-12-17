@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "streetfood_core:chili_ristra"
+    }
+  ],
+  "result": {
+    "id": "streetfood_core:chili",
+    "count": 9
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": {
+    "type": "neoforge:and",
+    "values": [
+      "#streetfood_core:has_wild_pineapple/secondary",
+      {
+        "type": "neoforge:not",
+        "value": "#streetfood_core:has_wild_pineapple/primary"
+      }
+    ]
+  },
+  "features": "streetfood_core:wild_pineapple_secondary",
+  "step": "vegetal_decoration"
+}

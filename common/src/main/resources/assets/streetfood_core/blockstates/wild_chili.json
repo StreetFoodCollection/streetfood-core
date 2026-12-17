@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "natural=false": {
+      "model": "streetfood_core:block/wild_chili"
+    },
+    "natural=true": {
+      "model": "streetfood_core:block/wild_chili"
+    }
+  }
+}

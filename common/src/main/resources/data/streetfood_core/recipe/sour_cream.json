@@ -1,0 +1,29 @@
+{
+  "type": "streetfood_core:mixing",
+  "ingredients": [
+    {
+      "ingredient": {
+        "item": "minecraft:milk_bucket"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:brown_mushroom"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "id": "streetfood_core:sour_cream",
+    "count": 1
+  },
+  "processing_ticks": 6000,
+  "bowl": {
+    "action": "ferment",
+    "packaged_remainders": {
+      "minecraft:milk_bucket": "minecraft:bucket"
+    },
+    "output_vessel": "minecraft:bowl"
+  }
+}

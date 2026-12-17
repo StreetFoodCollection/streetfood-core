@@ -1,0 +1,50 @@
+plugins {
+    alias(libs.plugins.loom)
+}
+
+repositories {
+    maven { url = 'https://maven.parchmentmc.org/' }
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${rootProject.minecraft_version}"
+    mappings loom.layered {
+        officialMojangMappings()
+        parchment("org.parchmentmc.data:parchment-${rootProject.parchment_minecraft_version}:${rootProject.parchment_mappings_version}@zip")
+    }
+    modImplementation(libs.fabric.loader)
+    modImplementation(libs.fabric.api)
+}
+
+loom {
+    runs {
+        client {
+            client()
+            runDir('run/client')
+        }
+        server {
+            server()
+            programArg('--nogui')
+            runDir('run/server')
+        }
+    }
+}
+
+tasks.named('processResources') {
+    def properties = [
+        mod_id: rootProject.mod_id,
+        mod_name: rootProject.mod_name,
+        mod_version: rootProject.mod_version,
+        mod_license: rootProject.mod_license,
+        minecraft_version: rootProject.minecraft_version,
+        fabric_loader_version: libs.versions.fabric.loader.get(),
+        fabric_api_version: libs.versions.fabric.api.get()
+    ]
+    inputs.properties(properties)
+    filesMatching('fabric.mod.json') { expand(properties) }
+}
+
+loom { mods { streetfood_core { sourceSet(sourceSets.main) } } }
+apply from: rootProject.file('gradle/optional-tooltips.gradle')
+
+apply from: rootProject.file('gradle/optional-jei.gradle')

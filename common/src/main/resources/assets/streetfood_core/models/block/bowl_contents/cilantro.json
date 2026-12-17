@@ -1,0 +1,6 @@
+{
+  "parent": "streetfood_core:block/bowl_contents/base/leaves",
+  "textures": {
+    "food": "streetfood_core:block/bowl_contents/cilantro"
+  }
+}

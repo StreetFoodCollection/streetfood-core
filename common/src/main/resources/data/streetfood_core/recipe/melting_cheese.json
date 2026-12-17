@@ -1,0 +1,25 @@
+{
+  "type": "streetfood_core:mixing",
+  "ingredients": [
+    {
+      "ingredient": {
+        "item": "streetfood_core:fresh_cheese"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "streetfood_core:salt"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "id": "streetfood_core:melting_cheese",
+    "count": 1
+  },
+  "processing_ticks": 600,
+  "bowl": {
+    "action": "knead"
+  }
+}

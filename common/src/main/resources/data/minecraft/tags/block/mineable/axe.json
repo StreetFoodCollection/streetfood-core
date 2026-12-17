@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "streetfood_core:mixing_bowl",
+    "streetfood_core:grinder",
+    "streetfood_core:lime_log",
+    "streetfood_core:oil_press"
+  ]
+}

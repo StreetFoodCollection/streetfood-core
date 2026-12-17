@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "items": {
+    "streetfood_core:mayonnaise": "streetfood_core:textures/item/mayonnaise_uncontained.png",
+    "streetfood_core:sour_cream": "streetfood_core:textures/item/sour_cream_uncontained.png"
+  }
+}

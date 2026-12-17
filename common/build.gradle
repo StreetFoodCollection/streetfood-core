@@ -1,0 +1,12 @@
+plugins {
+    alias(libs.plugins.moddev)
+}
+
+// Vanilla Minecraft only: loader API imports must fail compilation here.
+neoForge {
+    neoFormVersion = libs.versions.neoform.get()
+    parchment {
+        minecraftVersion = rootProject.parchment_minecraft_version
+        mappingsVersion = rootProject.parchment_mappings_version
+    }
+}

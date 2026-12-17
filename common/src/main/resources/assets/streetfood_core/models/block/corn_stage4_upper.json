@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "streetfood_core:block/corn_stage4_top"
+  }
+}

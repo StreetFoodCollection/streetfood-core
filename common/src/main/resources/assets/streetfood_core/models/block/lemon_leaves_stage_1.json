@@ -1,0 +1,7 @@
+{
+  "parent": "streetfood_core:block/base/citrus_leaves",
+  "render_type": "minecraft:cutout_mipped",
+  "textures": {
+    "fruit": "streetfood_core:block/lemon_fruit_stage_1"
+  }
+}

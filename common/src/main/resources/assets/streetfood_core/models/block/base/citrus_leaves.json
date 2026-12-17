@@ -1,0 +1,127 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "#leaves",
+    "leaves": "minecraft:block/oak_leaves"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "down": {
+          "texture": "#leaves",
+          "cullface": "down",
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#leaves",
+          "cullface": "up",
+          "tintindex": 0
+        },
+        "north": {
+          "texture": "#leaves",
+          "cullface": "north",
+          "tintindex": 0
+        },
+        "south": {
+          "texture": "#leaves",
+          "cullface": "south",
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#leaves",
+          "cullface": "west",
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#leaves",
+          "cullface": "east",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        -0.016,
+        -0.016,
+        -0.016
+      ],
+      "to": [
+        16.016,
+        16.016,
+        16.016
+      ],
+      "faces": {
+        "down": {
+          "texture": "#fruit",
+          "cullface": "down",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#fruit",
+          "cullface": "up",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#fruit",
+          "cullface": "north",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#fruit",
+          "cullface": "south",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#fruit",
+          "cullface": "west",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#fruit",
+          "cullface": "east",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    }
+  ]
+}

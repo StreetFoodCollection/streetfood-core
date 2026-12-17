@@ -1,0 +1,6 @@
+{
+  "parent": "streetfood_core:block/bowl_contents/base/chopped",
+  "textures": {
+    "food": "streetfood_core:block/bowl_contents/garlic"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.streetfood.core.neoforge.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "SaltSmeltingMixin",
+    "RoasterDestructionMixin",
+    "RoasterPlayerDestructionMixin"
+  ],
+  "client": ["MixingBowlSlotSpriteMixin", "RegionalFireworkFactoryMixin"],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

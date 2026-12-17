@@ -1,0 +1,15 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": {
+    "type": "neoforge:and",
+    "values": [
+      "#streetfood_core:has_wild_cilantro/secondary",
+      {
+        "type": "neoforge:not",
+        "value": "#streetfood_core:has_wild_cilantro/primary"
+      }
+    ]
+  },
+  "features": "streetfood_core:wild_cilantro_secondary",
+  "step": "vegetal_decoration"
+}

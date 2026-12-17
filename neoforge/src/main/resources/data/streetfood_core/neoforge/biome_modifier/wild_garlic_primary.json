@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#streetfood_core:has_wild_garlic/primary",
+  "features": "streetfood_core:wild_garlic_primary",
+  "step": "vegetal_decoration"
+}
