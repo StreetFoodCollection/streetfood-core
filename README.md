@@ -24,7 +24,7 @@ Optional integrations include JEI and supported block-information overlays. No r
 
 **[Official wiki](https://streetfood-wiki.pages.dev/)** ([Polski](https://streetfood-wiki.pages.dev/pl/)) — the complete guide to items, recipes, cooking mechanics and regional content.
 
-**CurseForge · Modrinth** — version 1.0.0 is in final release preparation. Download links will be added when available.
+**[CurseForge](https://www.curseforge.com/minecraft/mc-mods/streetfood-core)** — version 1.0.0 is available; version 1.1.0 is in preparation.
 
 ## Installation
 
@@ -36,6 +36,12 @@ Use Minecraft Java Edition 1.21.1 and Java 21. Choose one loader for the entire 
 | NeoForge | 21.1.266 |
 
 Place the matching Core 1.0.0 JAR in the `mods` folder. Remove older copies first. For multiplayer, use matching versions on server and clients.
+
+## Also in the collection
+
+<table>
+<tr><td width="28%"><img src="https://raw.githubusercontent.com/StreetFoodCollection/.github/main/profile/presentation/poland-logo.png" alt="StreetFood: Poland" width="180"></td><td><h3>StreetFood: Poland</h3>Discover Polish street food with zapiekanka, oscypek, obwarzanek, cebularz and pasztecik, plus two drinks and PRL-inspired market stands.<br><strong>1.0.0 — in final release preparation</strong></td></tr>
+</table>
 
 ## Collection & license
 
